@@ -23,10 +23,6 @@ A responsive NGO website created for the Queens Of Change Foundation Web Develop
 
 https://queens-of-change.vercel.app/
 
-## GitHub Repository
-
-https://github.com/YOUR-USERNAME/Queens-Of-Change
-
 ## Purpose
 
 This project was created to showcase creativity, frontend development skills, responsive web design, and interactive UI features as part of the internship selection process.
